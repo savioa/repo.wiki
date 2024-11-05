@@ -21,6 +21,8 @@
     [Artvee](https://artvee.com/)
     
 - Ferramentas
+    [Bye Bye Paywall](https://byebyepaywall.com/en/)
+
     [Google Cache Search: View Cached Pages & Websites](https://www.clickminded.com/google-cache-search/)
     
     [Tools for better thinking](https://untools.co/)
