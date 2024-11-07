@@ -1,7 +1,13 @@
-> There cannot be a crisis next week. My schedule is already full.
+> Mastery is the best goal because the rich can't buy it, the impatient can't rush it, the privileged can't inherit it, and nobody can steal it. You can only earn it through hard work. Mastery is the ultimate status. \
+— Derek Sivers
+
+> Sometimes fear does not subside and one must choose to do it afraid. \
+— Elisabeth Elliot (Discipline: The Glad Surrenderr)
+
+> There cannot be a crisis next week. My schedule is already full. \
 — Henry Kissinger
 
-> The amateur does not know what to do. The master knows what not to do.
+> The amateur does not know what to do. The master knows what not to do. \
 — James Clear
 
 > The person who carefully designs their daily routine goes further than the person who negotiates with themselves every day. \
