@@ -1,3 +1,39 @@
+> There cannot be a crisis next week. My schedule is already full.
+— Henry Kissinger
+
+> The amateur does not know what to do. The master knows what not to do.
+— James Clear
+
+> The person who carefully designs their daily routine goes further than the person who negotiates with themselves every day. \
+— Shane Parrish
+
+> No man was ever wise by chance. \
+— Seneca
+
+> Without courage we cannot practice any other virtue with consistency. We can't be kind, true, merciful, generous, or honest. \
+— Maya Angelou
+
+> 20 years from now, the only people who will remember that you worked late are your kids. \
+— David Clarke
+
+> The Gospel is not good advice to men but good news about Christ; not an invitation to us to do anything, but a declaration of what God has done; not a demand but an offer. \
+— John Stott (The Message of Galatians)
+
+> The cure for anything is salt water: sweat, tears or the sea. \
+—  Karen Blixen, writing as Isak Dinesen
+
+> If there is anything worse than being the second richest in the world it is being the former richest in the world. \
+— Tim Challies
+
+> The best goals are pursued from contentment instead of for contentment. \
+— Tim Challies
+
+> People pay to see others believe in themselves. \
+— Kim Gordon
+
+> In life the challenge is not so much to figure out how best to play the game; the challenge is to figure out what game you’re playing. \
+— Kwame Anthony Appiah
+
 > Sometimes it seems that it might be better to go back to those simpler days, that one might get more out of a less complex life. But it cannot be done. One changes with prosperity. We all think we should like to lead the simple life, and then we find that we have picked up a thousand little habits which we are quite unconscious of because they are a part of our very being-and these habits are not in the simple life. There is no going back-except as a broken man. \
 — Harvey Firestone, Men and Rubber (1926)
 
